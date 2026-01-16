@@ -10,8 +10,9 @@ export default function Home() {
             <Image
               src="https://avatars.githubusercontent.com/u/5436959?v=4"
               alt="Foto Profil Bang Hasan"
-              layout="fill"
-              objectFit="cover"
+              fill
+              sizes="128px"
+              className="object-cover"
               priority
             />
           </div>
