@@ -48,3 +48,9 @@ Perintah ini akan membuat folder `.next` yang berisi versi teroptimasi dari apli
 ## ✏️ Kustomisasi
 
 Semua konten utama halaman (teks, tautan sosial, dll.) dapat ditemukan dan diubah langsung di dalam file `src/app/page.tsx`.
+
+
+## By
+
+- [banghasan.com](https://banghasan.com)
+- banghasan@gmail.com
