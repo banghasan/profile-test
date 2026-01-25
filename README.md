@@ -54,3 +54,4 @@ Semua konten utama halaman (teks, tautan sosial, dll.) dapat ditemukan dan diuba
 
 - [banghasan.com](https://banghasan.com)
 - banghasan@gmail.com
+- [telegram](https://t.me/hasanudinhs)
