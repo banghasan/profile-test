@@ -2,6 +2,10 @@
 
 Ini adalah proyek landing page pribadi yang dibuat untuk [bangHasan.com](https://banghasan.com), dibangun menggunakan Next.js dan di-styling dengan Tailwind CSS.
 
+## Pengantar
+
+Hanya sebagai test-test-an ajah, jangan terlalu serius kawan!
+
 ## 🚀 Teknologi yang Digunakan
 
 - **Framework**: [Next.js](https://nextjs.org/)
